@@ -1,8 +1,8 @@
 ## Creation of the original line and acquisition of the population data
 
-***
-
 ### Firstly, we must create the original line that we will compare our extracted coefficients.
+
+***
 
 Line equation: 𝑦=𝑎𝑥+𝑏
 
@@ -15,6 +15,9 @@ To create the data I followed this steps:
 
 
 ### Moreover, we must define our population. For achieving that, firstly I created the class "Individual" to assign it to each individual in my population.
+
+***
+
 The class has to contain this characteristics:
 * Must have three attributes: "ngenes," the number of genes (int), "genotype" (numpy array) and "fitness". 
 * The number of genes defaults to 1 and the value of the fitness to 0, if no other value is specified.
@@ -23,6 +26,8 @@ The class has to contain this characteristics:
 
 
 ### Lastly, we must define a function called "assign_fitness"  that takes an individual from the "Individual" class as an argument and assigns the corresponding fitness (1/MSE) to the "fitness" attribute.
+
+***
 
 The formula for MSE: <img width="147" alt="image" src="https://github.com/elisagranadino/Lab1_PCC_ElisaGranadino/assets/132360096/e0469a81-b41d-4fa6-b389-60af35cb4cb6">
 
