@@ -1,4 +1,4 @@
-## Data acquisition
+## Creation of the original line and acquisition of the population data
 
 ***
 
