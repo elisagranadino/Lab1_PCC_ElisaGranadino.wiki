@@ -43,3 +43,6 @@ and 𝑢 is a random number between [0,1] and 𝜂 is the crowding factor or dis
 Implementation of the whole genetic algorithm, with small modifications in the previous functions. The "algorisme" function ensures that the best individual of each generation always passes to the next one. The probability of crossover between two parents is p_crossover, and the mutation of each offspring after crossover is executed only with a probability of p_mut_ind.
 
 A more thorough analysis of the function step by step:
+1. Firstly, for every individual in our population, we assign them a random fitness with the "assign_fitness" function created previously.
+2. Secondly, we iterate our algorithm 1000 times. All the following steps are executed for every iteration.
+3. Our algorithm replaces completely the original poblation with the most fitted offsprings. In order to achieve that, firsly we select the parents with the function "select".
