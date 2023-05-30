@@ -46,3 +46,11 @@ A more thorough analysis of the function step by step:
 1. Firstly, for every individual in our population, we assign them a random fitness with the "assign_fitness" function created previously.
 2. Secondly, we iterate our algorithm 1000 times. All the following steps are executed for every iteration.
 3. Our algorithm replaces completely the original poblation with the most fitted offsprings. In order to achieve that, firsly we select the parents with the function "select".
+4. With a probability p_crossover, the parents will crossover with the function "mate", generating two offsprings.
+5. With a probability p_mut_ind, both offsprings undergo a mutation with the function "mutate", where each of the genes in their genotype may mutate with the probability p_mut. 
+6. Both offsprings will belong to the new generation, even if they didn't mutate
+7. Steps 3-6 will repeat until the new generation has the same amount of individuals as the previous population.
+8. When we have the new generation, we assign each individual their fitness with the "assign_fitness" function. 
+9. For every iteration, the maximum and mean fitness of the population must be stored.
+
+The function will return the final population, the matrix containing the mean fitness for every iteration and the matrix containing the maximum fitness for every iteration.
